@@ -2,7 +2,7 @@
 # Artiste
  * Giuseppe Scartezzini
    - collaborateurs
-   - Augusto Giacometti
+     - Augusto Giacometti
 # Support
  * toile
  * bois
