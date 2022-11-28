@@ -7,6 +7,7 @@
  * toile
  * bois
  * papier
+ * pavatex
  * mur
 # Technique
  * aquarelle
