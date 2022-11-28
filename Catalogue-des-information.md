@@ -36,11 +36,6 @@
  * cubisme
  * abstrait
  * Stijl
-# Version 
- * préparatoire
- * version 1
- * version 2
- * version 3
 # Région de production
  * Nord:BS/BL/AG/ZH/
  * Ouest:GL/SH/AR/AI/SG/GR/TG
@@ -61,3 +56,4 @@
  * analogique
  * numérique
 # Images
+# Remarques
