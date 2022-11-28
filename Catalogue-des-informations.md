@@ -1,8 +1,8 @@
 # Oeuvre
 # Artiste
  * Giuseppe Scartezzini
- * collaborateurs
- * Augusto Giacometti
+   - collaborateurs
+   - Augusto Giacometti
 # Support
  * toile
  * bois
